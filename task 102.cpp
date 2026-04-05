@@ -6,7 +6,7 @@ using namespace std;
 const float WINDOW_W = 800.f;
 const float WINDOW_H = 600.f;
 const float INIT_RADIUS = 10.f;
-const float GROWTH_RATE = 40.f;   // pixels per second
+const float GROWTH_RATE = 40.f;   
 
 struct ball {
     CircleShape shape;
@@ -28,7 +28,7 @@ void initi(ball& b, float radius, Color color, float posx, float posy) {
 void grow(ball& b, float dt) {
     b.radius += GROWTH_RATE * dt;
     b.shape.setRadius(b.radius);
-    b.shape.setOrigin({ b.radius, b.radius });   // keep circle centered on (x,y)
+    b.shape.setOrigin({ b.radius, b.radius });   
 }
 
 bool collidesWithBounds(ball& b) {
